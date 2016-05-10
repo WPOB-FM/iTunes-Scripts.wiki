@@ -1,6 +1,6 @@
 Welcome to the iTunes-Scripts wiki!
 
-Requirements:
+> Requirements:
 	-iTunes
 	-MediaHuman Lyrics Finder
 	-Joe Liszovics's Explicit Lyrics Script for iTunes
@@ -17,3 +17,4 @@ is still doing what it needs to do.)
 7. After the script is done running, select all the files with the comment "Explicit" and run my second script "PermenantMusicRemoval.vbs"
 
 *My program is not gauarenteed 100% effective*
+> 
