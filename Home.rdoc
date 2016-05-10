@@ -1,6 +1,6 @@
 Welcome to the iTunes-Scripts wiki!
 
-> Requirements:
+Requirements:
 	-iTunes
 	-MediaHuman Lyrics Finder
 	-Joe Liszovics's Explicit Lyrics Script for iTunes
