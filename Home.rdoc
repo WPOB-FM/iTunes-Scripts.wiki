@@ -1,10 +1,10 @@
 Welcome to the iTunes-Scripts wiki!
 
 Requirements:
--iTunes
--MediaHuman Lyrics Finder
--Joe Liszovics's Explicit Lyrics Script for iTunes
--Joe Liszovics's Mass Deleter Script for iTunes
+1. iTunes
+2. MediaHuman Lyrics Finder
+3. Joe Liszovics's Explicit Lyrics Script for iTunes
+4. Joe Liszovics's Mass Deleter Script for iTunes
 
 Steps:
 1. Gather necessary materials
