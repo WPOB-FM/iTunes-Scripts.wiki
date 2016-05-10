@@ -17,4 +17,3 @@ is still doing what it needs to do.)
 7. After the script is done running, select all the files with the comment "Explicit" and run my second script "PermenantMusicRemoval.vbs"
 
 *My program is not gauarenteed 100% effective*
-> 
